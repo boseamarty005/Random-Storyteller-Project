@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Story Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>✨ Random Story Generator ✨</h1>
+        <p class="subtitle">Enter your story title and let magic happen!</p>
+
+        <input type="text" id="titleInput" placeholder="Enter your story title here...">
+        <br>
+        <button onclick="generateStory()">Generate Story</button>
+        <button onclick="generateDescription()">Generate Description</button>
+
+        <div id="output">
+            <h2 id="storyTitle"></h2>
+            <p id="storyText"></p>
+            <p id="storyDescription" style="margin-top:15px; font-style:italic; color:#e0f7fa;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
